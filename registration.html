@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Registration | Military Drone Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrapper">
+    <header><a href="index.html">Military Drone Information</a></header>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="types.html">Drone Types</a></li>
+        <li><a href="notable.html">Notable Drones</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="sources.html">Sources</a></li>
+        <li><a href="registration.html" class="active" aria-current="page">Demo Registration</a></li>
+      </ul>
+    </nav>
+    <main>
+        <h1>Drone Demonstration Registration</h1>
+        <p>Interested in seeing military drones in person? Use this sample form to express interest in a public educational demonstration or guided exhibit visit.</p>
+        <section class="form-panel"><h2>Registration form</h2>
+            <p>Fields marked with * are required.</p>
+            <!-- The POST method and action below are required by the assignment. -->
+            <form method="post" action="https://webdevbasics.net/scripts/javajam8.php">
+                <label for="myName">Full name *</label>
+                <input type="text" id="myName" name="myName" required>
+                <label for="myEmail">Email address *</label>
+                <input type="email" id="myEmail" name="myEmail" required>
+                <label for="visitType">Type of visit *</label>
+                <select id="visitType" name="visitType" required>
+                    <option value="">Choose a visit type</option>
+                    <option value="Demonstration">Educational drone demonstration</option>
+                    <option value="Guided exhibit">Guided exhibit visit</option>
+                </select>
+                <label for="visitDate">Preferred date *</label>
+                <input type="date" id="visitDate" name="visitDate" required>
+                <label for="visitors">Number of visitors *</label>
+                <input type="number" id="visitors" name="visitors" min="1" value="1" required>
+                <label for="myComments">Additional comments</label>
+                <textarea id="myComments" name="myComments" rows="5" cols="30"></textarea>
+                <input type="submit" value="Submit Registration">
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Military Drone Information &bull; Educational term project</p>
+        <p><a href="sources.html">Sources &amp; Credits</a></p>
+    </footer>
+</div>
+</body>
+</html>
