@@ -85,6 +85,14 @@ img { display: block; max-width: 100%; height: auto; }
     border-bottom: 1px solid #d4dcd2;
     margin-bottom: 20px;
 }
+
+.history-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    display: block;
+    margin: 20px auto;
+}
 .feature img { width: 100%; }
 .timeline { grid-template-columns: 1fr 1fr 1fr 1fr; gap: 12px; }
 .timeline div { background-color: #eff2ed; border-top: 4px solid #607663; padding: 15px; }
